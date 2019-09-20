@@ -1,0 +1,3 @@
+Se implementó un algoritmo que recorra el dataset y guarde en una lista enlazada la información necesaria para que la aplicación funcione, por ejemplo: url de la página donde se encuentra la película y el nombre.
+
+Se creó un algoritmo que carga el html referente al url que se encuentra en el dataset, este algoritmo crea un texto con la información que tiene el html, esto con el fin de poder recorrer el html para poder extraer la dirección de la imagen de la película y el trailer de la misma.
