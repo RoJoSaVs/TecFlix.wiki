@@ -1,0 +1,1 @@
+Se implementó una lista enlazada, para guardar la información necesaria del dataset esto con el fin de hacer que la app sea escalable y poder acceder de una manera sencilla a la información referente a cada película.
